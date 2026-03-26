@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="em">
+    <head>
+        <meta charset = "utf-8">
+        <style>
+            body{
+                background-image: linear-gradient(rgb(103, 80, 154),rgb(44, 24, 85)); 
+                color: rgb(44, 24, 85);
+                margin-top: 80px;
+                margin-bottom: 80px; 
+                div{
+                    color: #b5edcc; 
+                    font-family: "Rockwell", Arial, sans-serif;
+                    front-weight: bold; 
+                    letter-spacing: 5px; 
+                    line-height:150px;
+                    font-size: 60px; 
+                    text-align: center;
+                    transform: rotate(5deg);
+                }
+                .testing span {
+                    display: inline-block; 
+                    transform: rotate(-12deg); 
+                }
+                .offest{
+                    /*Increases left margin to move elements to the right */ 
+                    margin-left: 30px; 
+                }
+                .offset span {
+                    display: inline-block; 
+                    transform: rotate(-12deg); 
+                }
+            }
+        </style>
+    </head>
+    <body>
+
+        <!-- Text formated to dispay the text 'this too shall pass love it 
+            while you can for what it is' which each line roatated in opposite directions 
+            and each letter rotating in opposite directions 
+        -->
+
+        <div class="offset">
+            <span>t</span>h<span>i</span>s <span>t</span>o<span style="transform:rotate (-12deg);">o</span>
+            <span style="transform:font-size 120px;"></span>
+            
+        </div>
+        <div class="testing">
+            <span style="transform:rotate (-5deg);">
+                s<span>h</span>a<span>l</span>l 
+                <span>p</span>a<span style="transform:rotate (12deg);">s</span>s
+            </span>      
+        </div>
+
+        <div class="offset">
+            <span>l</span>o<span>v</span>e <span>i</span>t<span style="transform:rotate (-12deg);"></span>
+            <span style="transform:font-size 120px;"></span>
+            
+        </div>
+
+        <div class="testing">
+            <span style="transform:rotate (-5deg);">
+                w<span>h</span>i<span>l</span>e 
+                <span>y</span>o<span>u</span> c<span>a</span>n
+                <span style="transform:rotate (12deg);"></span>
+            </span>      
+        </div>
+        
+        <div class="offset">    
+            f<span>o</span>r <span>w</span>h<span>a</span>t <span>i</span>t 
+            <span style="transform:rotate (-12deg);">i</span>s
+            <span style="transform:font-size 120px;"></span>
+        </div>
+
+
+        <!-- This text will appear when the user first clicks on the cite or when they reload it
+            to make them angry 
+        -->
+        <script>
+            alert("hello");
+            alert("how are you?"); 
+            alert("i hope you're well");
+            alert("wait...");
+            alert("is this annoying?")
+            alert("i'm sorry"); 
+            alert("i'll go now");
+            console.log("hi here too!"); 
+        </script>
+
+    </body>
+    
+
+</html>
